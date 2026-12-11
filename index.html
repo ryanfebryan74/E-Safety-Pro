@@ -351,6 +351,22 @@ html.esf body>*:not(#app):not(#pm):not(#cm):not(#qm):not(#qt):not(#ld):not(#ap):
 @keyframes botup{0%{transform:translateY(0);opacity:0}15%{opacity:.7}85%{opacity:.5}100%{transform:translateY(-105vh);opacity:0}}
 @keyframes botin{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.bot-ov *{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+
+/* ===== V2 Login ponsel: tata letak proporsional ===== */
+@media(max-width:820px){
+#login{min-height:100%;background:linear-gradient(160deg,#0B2A8A,#1E4FD8 70%,#38BDF8)}
+.lp1{align-items:center;text-align:center;padding:calc(env(safe-area-inset-top,0px) + 34px) 20px 60px;gap:14px}
+.lp1>div:nth-of-type(1){flex-direction:column;gap:12px!important;text-align:center}
+.lp1>div:nth-of-type(1)>div{font-size:25px!important;letter-spacing:.2px}
+.lp1>div:nth-of-type(2){justify-content:center;gap:6px!important}
+.lp1 h2{max-width:300px;margin:0 auto!important;font-size:13px!important}
+.lp2{flex:1;display:flex;align-items:stretch;padding:0;background:transparent}
+.lbox{max-width:none;width:100%;margin:-32px 0 0;border-radius:28px 28px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom,0px));box-shadow:0 -12px 32px #0B2A8A40;display:flex;flex-direction:column}
+.lbox h1{font-size:24px}
+.lbox>*:last-child{margin-top:auto!important;padding-top:16px;text-align:center}
+}
+@media(min-width:560px) and (max-width:820px){.lbox{max-width:520px;margin:-32px auto 0}}
+@media(max-width:820px) and (max-height:700px){.lp1{padding-top:18px;padding-bottom:40px;gap:8px}.lp1>div:nth-of-type(1){gap:4px!important}.lbox{padding-top:20px;margin-top:-26px}.lbox h1{font-size:22px}.lbox .demo{margin-top:10px}.lp1>div:nth-of-type(2),.lp1 h2{display:none!important}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs><linearGradient id="lgL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7DD3FC"/><stop offset="1" stop-color="#2563EB"/></linearGradient><linearGradient id="lgR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#1E3A8A"/></linearGradient><linearGradient id="lgI" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1E40AF"/><stop offset="1" stop-color="#0B1B5C"/></linearGradient><linearGradient id="lgO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FDBA74"/><stop offset="1" stop-color="#EA580C"/></linearGradient><linearGradient id="lgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4ADE80"/><stop offset="1" stop-color="#15803D"/></linearGradient><linearGradient id="lgH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#1E3A8A" flood-opacity=".5"/></filter></defs></svg>
 <div id="app"></div>
